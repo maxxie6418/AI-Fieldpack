@@ -71,6 +71,9 @@ ai-fieldpack/
 
 ## 怎么用
 
+- [Orca、Codex 与 Pi 的多 Agent 协作实验](_lab/1231_orca_pi_多智能体协作/README.md)记录了从外部派单到原生编排的过程、失败案例和成本。
+- [orca-pi-team](packs/skills/orca-pi-team/SKILL.md) 可用于在 Orca 中分工、验收、返工和恢复任务。
+
 本仓库的操作约定集中在 [AGENTS.md](AGENTS.md)：
 
 - **硬性规则**：单一位置、定稿文件不能随意改动、`git mv`、完成即提交、隐私与密钥严禁入库、不碰未知的改动、不确定就问、联动更新自行完成、动高风险改动先问。

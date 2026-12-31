@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orca 多 Agent 协作"
+  short_description: "由 Codex 调度 Pi 并行开发，管理依赖、独立验收、返工和故障恢复"
+  default_prompt: "使用 $orca-pi-team 按当前项目要求拆分任务，调度 Pi 执行并由 Codex 独立验收。"
